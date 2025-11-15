@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <input type="radio" name="formToggle" id="login" checked>
+    <input type="radio" name="formToggle" id="register">
+
+    <div class="container">
+      <div class="tab-header">
+        <label for="login" class="tab login-tab">Login</label>
+        <label for="register" class="tab register-tab">Register</label>
+      </div>
+
+      <!-- ===== LOGIN FORM ===== -->
+      <form class="form login-form">
+        <h2>Welcome Back</h2>
+
+        <div class="form-control">
+          <input type="text" required>
+          <label>Email</label>
+        </div>
+
+        <div class="form-control">
+          <input type="password" required>
+          <label>Password</label>
+        </div>
+
+        <button class="btn">Login</button>
+        <p class="text">Don’t have an account? <label for="register" class="switch-link">Register</label></p>
+      </form>
+
+      <!-- ===== REGISTER FORM ===== -->
+      <form class="form register-form">
+        <h2>Create Account</h2>
+
+        <div class="form-control">
+          <input type="text" required>
+          <label>Full Name</label>
+        </div>
+
+        <div class="form-control">
+          <input type="text" required>
+          <label>Email</label>
+        </div>
+
+        <div class="form-control">
+          <input type="password" required>
+          <label>Password</label>
+        </div>
+
+        <button class="btn">Register</button>
+        <p class="text">Already have an account? <label for="login" class="switch-link">Login</label></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
